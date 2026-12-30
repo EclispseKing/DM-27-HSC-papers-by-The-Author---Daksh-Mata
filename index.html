@@ -925,47 +925,90 @@
       margin-top: auto;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 10px;
     }
 
-    .pdf-row {
+    .pdf-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 9px 10px;
+      border-radius: var(--radius-sm);
+      background: rgba(5, 6, 10, 0.52);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+    }
+
+    .pdf-group-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .pdf-group-label.qp { color: #bae6fd; }
+    .pdf-group-label.ak { color: #ddd6fe; }
+
+    .pdf-btn-pair {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
+      gap: 7px;
     }
 
-    .btn-pdf {
+    .btn-view, .btn-dl {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 10px 8px;
-      border-radius: var(--radius-sm);
+      gap: 6px;
+      padding: 8px 10px;
+      border-radius: var(--radius-pill);
       font-size: 12px;
       font-weight: 650;
       text-align: center;
       transition: all 180ms var(--ease);
     }
 
-    .btn-qp {
-      background: rgba(34, 211, 238, 0.14);
-      border: 1px solid rgba(34, 211, 238, 0.34);
+    .btn-view svg, .btn-dl svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    .btn-view-qp {
+      background: rgba(34, 211, 238, 0.16);
+      border: 1px solid rgba(34, 211, 238, 0.38);
       color: #e0f2fe;
     }
 
-    .btn-qp:hover {
-      background: rgba(34, 211, 238, 0.25);
+    .btn-view-qp:hover {
+      background: rgba(34, 211, 238, 0.28);
       border-color: var(--cyan);
+      color: #ffffff;
     }
 
-    .btn-ak {
-      background: rgba(167, 139, 250, 0.15);
-      border: 1px solid rgba(167, 139, 250, 0.36);
+    .btn-view-ak {
+      background: rgba(167, 139, 250, 0.18);
+      border: 1px solid rgba(167, 139, 250, 0.4);
       color: #f3e8ff;
     }
 
-    .btn-ak:hover {
-      background: rgba(167, 139, 250, 0.26);
+    .btn-view-ak:hover {
+      background: rgba(167, 139, 250, 0.3);
       border-color: var(--violet);
+      color: #ffffff;
+    }
+
+    .btn-dl {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      color: var(--text-secondary);
+    }
+
+    .btn-dl:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: var(--border-strong);
+      color: #ffffff;
     }
 
     .btn-solved {
@@ -1370,6 +1413,108 @@
       line-height: 1.5;
     }
 
+    /* Full-Screen Live PDF Preview Modal */
+    .pdf-modal-backdrop {
+      padding: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .pdf-modal-backdrop {
+        padding: 18px;
+      }
+    }
+
+    .pdf-modal-shell {
+      width: 100%;
+      height: 100%;
+      max-width: 1240px;
+      max-height: 94vh;
+      display: flex;
+      flex-direction: column;
+      border-radius: var(--radius-lg);
+      background: rgba(9, 13, 24, 0.96);
+      border: 1px solid rgba(34, 211, 238, 0.34);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 30px 85px rgba(0, 0, 0, 0.9);
+      overflow: hidden;
+    }
+
+    .pdf-modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 16px;
+      background: rgba(13, 19, 34, 0.95);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .pdf-modal-title {
+      font-size: 0.98rem;
+      font-weight: 750;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+
+    .pdf-modal-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pdf-hdr-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 650;
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-subtle);
+      transition: all 180ms var(--ease);
+    }
+
+    .pdf-hdr-btn:hover {
+      background: rgba(34, 211, 238, 0.16);
+      border-color: rgba(34, 211, 238, 0.45);
+      color: #ffffff;
+    }
+
+    .pdf-hdr-btn.primary {
+      background: rgba(34, 211, 238, 0.14);
+      border-color: rgba(34, 211, 238, 0.36);
+      color: #e0f2fe;
+    }
+
+    .pdf-fallback-bar {
+      padding: 7px 16px;
+      background: rgba(251, 191, 36, 0.08);
+      border-bottom: 1px solid rgba(251, 191, 36, 0.2);
+      font-size: 11.8px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    .pdf-frame-wrap {
+      flex: 1;
+      width: 100%;
+      min-height: 0;
+      background: #0b0f1a;
+    }
+
+    .pdf-iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
     /* =========================================================================
        9. FLOATING EXAM TIMER PILL & TOAST
        ========================================================================= */
@@ -1614,6 +1759,26 @@
         </div>
       </div>
       <button id="unzipDoneBtn" type="button" class="modal-cta">Got It — Back to Vault</button>
+    </div>
+  </div>
+
+  <!-- FULL-SCREEN LIVE PDF PREVIEW MODAL -->
+  <div id="pdfModal" class="modal-backdrop pdf-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
+    <div class="pdf-modal-shell">
+      <div class="pdf-modal-header">
+        <h2 id="pdfModalTitle" class="pdf-modal-title">Document Preview</h2>
+        <div class="pdf-modal-actions">
+          <a id="pdfNewTabBtn" href="#" target="_blank" rel="noopener noreferrer" class="pdf-hdr-btn primary">Open in New Tab</a>
+          <a id="pdfDownloadBtn" href="#" download="" class="pdf-hdr-btn">Download</a>
+          <button id="pdfCloseBtn" type="button" class="modal-x" aria-label="Close PDF preview">&times;</button>
+        </div>
+      </div>
+      <div class="pdf-fallback-bar">
+        Preview not loading on your mobile browser? Tap Open in New Tab or Download above.
+      </div>
+      <div class="pdf-frame-wrap">
+        <iframe id="pdfIframe" class="pdf-iframe" title="Live PDF Preview"></iframe>
+      </div>
     </div>
   </div>
 
@@ -2168,6 +2333,13 @@
       const openUnzipBtn = document.getElementById('openUnzipBtn');
       const footerUnzipBtn = document.getElementById('footerUnzipBtn');
 
+      const pdfModal = document.getElementById('pdfModal');
+      const pdfModalTitle = document.getElementById('pdfModalTitle');
+      const pdfNewTabBtn = document.getElementById('pdfNewTabBtn');
+      const pdfDownloadBtn = document.getElementById('pdfDownloadBtn');
+      const pdfCloseBtn = document.getElementById('pdfCloseBtn');
+      const pdfIframe = document.getElementById('pdfIframe');
+
       const howToBtn = document.getElementById('howToBtn');
       const quickStartStrip = document.getElementById('quickStartStrip');
 
@@ -2227,7 +2399,10 @@
       }
 
       function syncBodyLock() {
-        const anyOpen = termsModal.classList.contains('open') || unzipModal.classList.contains('open');
+        const anyOpen =
+          termsModal.classList.contains('open') ||
+          unzipModal.classList.contains('open') ||
+          pdfModal.classList.contains('open');
         document.body.classList.toggle('modal-open', anyOpen);
       }
 
@@ -2295,9 +2470,32 @@
         if (e.target === unzipModal) closeUnzip();
       });
 
+      function openPdfModal(title, url, filename) {
+        pdfModalTitle.textContent = title;
+        pdfNewTabBtn.href = url;
+        pdfDownloadBtn.href = url;
+        pdfDownloadBtn.setAttribute('download', filename);
+        pdfIframe.src = url;
+        pdfModal.classList.add('open');
+        syncBodyLock();
+      }
+
+      function closePdfModal() {
+        pdfModal.classList.remove('open');
+        pdfIframe.src = '';
+        syncBodyLock();
+      }
+
+      pdfCloseBtn.addEventListener('click', closePdfModal);
+
+      pdfModal.addEventListener('click', function (e) {
+        if (e.target === pdfModal) closePdfModal();
+      });
+
       document.addEventListener('keydown', function (e) {
         if (e.key !== 'Escape') return;
-        if (unzipModal.classList.contains('open')) closeUnzip();
+        if (pdfModal.classList.contains('open')) closePdfModal();
+        else if (unzipModal.classList.contains('open')) closeUnzip();
         else if (termsModal.classList.contains('open') && isTermsAgreed()) closeTerms();
       });
 
@@ -2394,6 +2592,9 @@
           return;
         }
 
+        const eyeSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>';
+        const dlSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>';
+
         cardsGrid.innerHTML = list.map(function (s) {
           const solved = solvedSet.has(s.id);
           const qpHref = 'pdfs/' + encodeURIComponent(s.qpFile);
@@ -2413,9 +2614,19 @@
                   '<span class="ct-value" id="ctv-' + s.id + '">--d --h --m --s</span>' +
                 '</div>' +
                 '<div class="card-actions">' +
-                  '<div class="pdf-row">' +
-                    '<a class="btn-pdf btn-qp" href="' + qpHref + '" download="' + s.qpFile + '">Question Paper</a>' +
-                    '<a class="btn-pdf btn-ak" href="' + akHref + '" download="' + s.akFile + '">Model Answer Key</a>' +
+                  '<div class="pdf-group">' +
+                    '<div class="pdf-group-label qp">Question Paper</div>' +
+                    '<div class="pdf-btn-pair">' +
+                      '<button type="button" class="btn-view btn-view-qp" data-view-pdf="qp" data-sid="' + s.id + '">' + eyeSvg + '<span>View</span></button>' +
+                      '<a class="btn-dl" href="' + qpHref + '" download="' + s.qpFile + '">' + dlSvg + '<span>Download</span></a>' +
+                    '</div>' +
+                  '</div>' +
+                  '<div class="pdf-group">' +
+                    '<div class="pdf-group-label ak">Model Answer Key</div>' +
+                    '<div class="pdf-btn-pair">' +
+                      '<button type="button" class="btn-view btn-view-ak" data-view-pdf="ak" data-sid="' + s.id + '">' + eyeSvg + '<span>View</span></button>' +
+                      '<a class="btn-dl" href="' + akHref + '" download="' + s.akFile + '">' + dlSvg + '<span>Download</span></a>' +
+                    '</div>' +
                   '</div>' +
                   '<button type="button" class="btn-solved' + (solved ? ' solved' : '') + '" data-solve="' + s.id + '">' +
                     (solved ? '\u2713 Solved' : 'Mark Solved') +
@@ -2438,6 +2649,19 @@
       });
 
       cardsGrid.addEventListener('click', function (e) {
+        const viewBtn = e.target.closest('[data-view-pdf]');
+        if (viewBtn) {
+          const kind = viewBtn.getAttribute('data-view-pdf');
+          const sid = Number(viewBtn.getAttribute('data-sid'));
+          const subj = SUBJECTS.find(function (item) { return item.id === sid; });
+          if (!subj) return;
+          const isQp = kind === 'qp';
+          const file = isQp ? subj.qpFile : subj.akFile;
+          const label = isQp ? 'Question Paper' : 'Model Answer Key';
+          openPdfModal(subj.name + ' (' + subj.code + ') \u2014 ' + label, 'pdfs/' + encodeURIComponent(file), file);
+          return;
+        }
+
         const btn = e.target.closest('[data-solve]');
         if (!btn) return;
         const id = Number(btn.getAttribute('data-solve'));
