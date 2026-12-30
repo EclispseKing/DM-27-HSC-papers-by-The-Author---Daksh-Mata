@@ -1,0 +1,2697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HSC 2027 // DM-27 Vault</title>
+  <meta name="description" content="18 Board-Ready Maharashtra HSC Class 12 Practice Papers, Model Answer Keys, live exam countdowns & chapter weightage by Daksh Mata." />
+  <meta name="theme-color" content="#05060a" />
+
+  <!-- Open Graph / WhatsApp / Telegram Preview Meta Tags -->
+  <meta property="og:title" content="HSC 2027 // DM-27 Vault" />
+  <meta property="og:description" content="18 Board-Ready Maharashtra HSC Class 12 Practice Papers, Model Answer Keys, live exam countdowns & chapter weightage by Daksh Mata." />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter / X Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HSC 2027 // DM-27 Vault" />
+  <meta name="twitter:description" content="18 Board-Ready Maharashtra HSC Class 12 Practice Papers, Model Answer Keys, live exam countdowns & chapter weightage by Daksh Mata." />
+
+  <style>
+    /* =========================================================================
+       1. DESIGN TOKENS & RESET (ZERO EXTERNAL DEPENDENCIES)
+       ========================================================================= */
+    :root {
+      --bg-obsidian: #05060a;
+      --bg-panel: rgba(13, 17, 29, 0.74);
+      --bg-card: rgba(15, 21, 36, 0.68);
+      --bg-card-hover: rgba(20, 28, 48, 0.84);
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.28);
+
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+
+      --cyan: #22d3ee;
+      --violet: #a78bfa;
+      --emerald: #34d399;
+      --amber: #fbbf24;
+      --pink: #f472b6;
+
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-pill: 9999px;
+
+      --shadow-glass: 0 22px 50px -20px rgba(0, 0, 0, 0.8);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      color-scheme: dark;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-obsidian);
+      color: var(--text-primary);
+      line-height: 1.6;
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* Ambient Background Glow */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 0%, #0d1429 0%, #05060a 60%);
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(115px);
+      opacity: 0.24;
+    }
+
+    .orb-cyan {
+      width: 520px;
+      height: 520px;
+      top: -180px;
+      left: -120px;
+      background: radial-gradient(circle, #06b6d4 0%, transparent 70%);
+    }
+
+    .orb-violet {
+      width: 560px;
+      height: 560px;
+      top: 16%;
+      right: -190px;
+      background: radial-gradient(circle, #7c3aed 0%, transparent 70%);
+    }
+
+    .orb-emerald {
+      width: 440px;
+      height: 440px;
+      bottom: -150px;
+      left: 28%;
+      opacity: 0.14;
+      background: radial-gradient(circle, #10b981 0%, transparent 70%);
+    }
+
+    .grid-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(148, 163, 184, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.03) 1px, transparent 1px);
+      background-size: 46px 46px;
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 15%, black 15%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 15%, black 15%, transparent 100%);
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.84); }
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 28px 18px 92px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 46px 28px 96px;
+      }
+    }
+
+    .glass {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: var(--shadow-glass);
+    }
+
+    /* =========================================================================
+       2. HERO SECTION & MASTER COUNTDOWN
+       ========================================================================= */
+    .hero {
+      text-align: center;
+      padding: 18px 0 36px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 15px;
+      border-radius: var(--radius-pill);
+      background: rgba(34, 211, 238, 0.08);
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--cyan);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 10px var(--cyan);
+      animation: pulseDot 1.8s ease-in-out infinite;
+    }
+
+    .hero-title {
+      font-size: clamp(2.4rem, 6vw, 4.4rem);
+      font-weight: 850;
+      letter-spacing: -0.035em;
+      line-height: 1.05;
+      margin-bottom: 12px;
+      background: linear-gradient(135deg, #ffffff 15%, #bae6fd 55%, #c4b5fd 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-tagline {
+      font-size: clamp(0.95rem, 1.9vw, 1.12rem);
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+
+    .master-timer-card {
+      max-width: 740px;
+      margin: 0 auto 22px;
+      padding: 22px 18px 18px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .master-timer-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--cyan), var(--violet), transparent);
+    }
+
+    .master-timer-heading {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .master-timer-heading strong {
+      color: var(--cyan);
+    }
+
+    .cd-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 520px) {
+      .cd-grid { gap: 14px; }
+    }
+
+    .cd-box {
+      background: rgba(5, 6, 10, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: var(--radius-md);
+      padding: 14px 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .cd-num {
+      font-family: var(--font-mono);
+      font-size: clamp(1.5rem, 4.4vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 6px;
+    }
+
+    .cd-box:nth-child(1) .cd-num { color: var(--cyan); }
+    .cd-box:nth-child(2) .cd-num { color: #67e8f9; }
+    .cd-box:nth-child(3) .cd-num { color: var(--violet); }
+    .cd-box:nth-child(4) .cd-num { color: var(--emerald); }
+
+    .cd-lbl {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    .master-status-banner {
+      display: none;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      background: rgba(52, 211, 153, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      color: var(--emerald);
+    }
+
+    .timetable-note {
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--text-muted);
+      background: rgba(251, 191, 36, 0.06);
+      border: 1px solid rgba(251, 191, 36, 0.22);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      text-align: left;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .btn-primary, .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: var(--radius-pill);
+      font-size: 13.5px;
+      font-weight: 700;
+      transition: all 180ms var(--ease);
+    }
+
+    .btn-primary {
+      color: #04070e;
+      background: linear-gradient(135deg, var(--cyan), #60a5fa, var(--violet));
+      box-shadow: 0 10px 26px -8px rgba(34, 211, 238, 0.5);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+
+    .btn-secondary {
+      color: #e0f2fe;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      background: rgba(34, 211, 238, 0.14);
+      border-color: rgba(34, 211, 238, 0.5);
+    }
+
+    .progress-card {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(13, 17, 29, 0.66);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .progress-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .progress-top strong {
+      color: var(--emerald);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      border-radius: var(--radius-pill);
+      background: rgba(148, 163, 184, 0.14);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(90deg, var(--cyan), var(--emerald));
+      box-shadow: 0 0 12px rgba(52, 211, 153, 0.5);
+      transition: width 360ms var(--ease);
+    }
+
+    .local-save-note {
+      margin-top: 8px;
+      font-size: 11.2px;
+      line-height: 1.45;
+      color: var(--text-dim);
+      text-align: center;
+    }
+
+    /* =========================================================================
+       3. AUTHOR'S FAREWELL NOTE
+       ========================================================================= */
+    .author-note {
+      position: relative;
+      padding: 26px 24px 24px 28px;
+      margin: 10px 0 38px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, rgba(16, 22, 40, 0.85), rgba(9, 13, 24, 0.9));
+      border: 1px solid rgba(167, 139, 250, 0.28);
+      box-shadow: 0 0 42px -18px rgba(167, 139, 250, 0.35), var(--shadow-glass);
+      overflow: hidden;
+    }
+
+    .author-note::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 4px;
+      background: linear-gradient(180deg, var(--cyan), var(--violet), var(--pink));
+    }
+
+    .author-note-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .author-note-head h2 {
+      font-size: 1.12rem;
+      font-weight: 750;
+      color: #ffffff;
+    }
+
+    .note-tag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(167, 139, 250, 0.14);
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      color: #ddd6fe;
+    }
+
+    .author-note p {
+      font-size: 0.96rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .author-note-sig {
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--cyan);
+    }
+
+    /* =========================================================================
+       4. SEARCH, GROUP FILTERS, QUICK-START & .ZIP PACK BAR
+       ========================================================================= */
+    .controls-panel {
+      padding: 20px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .search-row {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 680px) {
+      .search-row {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      max-width: 440px;
+    }
+
+    .search-wrap svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 17px;
+      height: 17px;
+      color: var(--text-dim);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 11px 14px 11px 42px;
+      border-radius: var(--radius-sm);
+      background: rgba(5, 6, 10, 0.78);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-size: 0.92rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 180ms var(--ease), box-shadow 180ms var(--ease);
+    }
+
+    .search-input::placeholder { color: var(--text-dim); }
+
+    .search-input:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.14);
+    }
+
+    .match-count {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .filter-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-bottom: 8px;
+    }
+
+    .chip-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      transition: all 180ms var(--ease);
+    }
+
+    .chip:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: var(--border-strong);
+      color: #ffffff;
+    }
+
+    .chip.active {
+      background: linear-gradient(135deg, rgba(34, 211, 238, 0.2), rgba(167, 139, 250, 0.22));
+      border-color: rgba(34, 211, 238, 0.58);
+      color: #ffffff;
+      box-shadow: 0 0 18px -5px rgba(34, 211, 238, 0.45);
+    }
+
+    .how-to-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 650;
+      color: var(--cyan);
+      background: rgba(34, 211, 238, 0.08);
+      border: 1px solid rgba(34, 211, 238, 0.3);
+      transition: all 180ms var(--ease);
+      white-space: nowrap;
+    }
+
+    .how-to-pill:hover {
+      background: rgba(34, 211, 238, 0.16);
+      color: #ffffff;
+    }
+
+    .quick-start-strip {
+      display: none;
+      margin-top: 10px;
+      padding: 12px 15px;
+      border-radius: var(--radius-sm);
+      background: rgba(5, 6, 10, 0.72);
+      border: 1px solid rgba(34, 211, 238, 0.24);
+      font-size: 12.6px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    .quick-start-strip.open {
+      display: block;
+    }
+
+    /* Group Pack Download Bar */
+    .pack-bar {
+      padding: 20px 22px;
+      margin-bottom: 10px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, rgba(16, 24, 44, 0.85), rgba(9, 14, 26, 0.9));
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      box-shadow: var(--shadow-glass);
+    }
+
+    .pack-top {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (min-width: 720px) {
+      .pack-top {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .pack-title-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 5px;
+    }
+
+    .pack-title {
+      font-size: 1.08rem;
+      font-weight: 750;
+      color: #ffffff;
+    }
+
+    .pack-badge {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      background: rgba(34, 211, 238, 0.14);
+      border: 1px solid rgba(34, 211, 238, 0.34);
+      color: var(--cyan);
+    }
+
+    .pack-includes {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+    }
+
+    .pack-dl-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #04070e;
+      background: linear-gradient(135deg, var(--cyan), #60a5fa, var(--violet));
+      box-shadow: 0 10px 26px -8px rgba(34, 211, 238, 0.5);
+      transition: all 180ms var(--ease);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .pack-dl-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+
+    .pack-dl-btn.started {
+      background: linear-gradient(135deg, var(--emerald), #10b981);
+    }
+
+    .pack-helper {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(148, 163, 184, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12.4px;
+      color: var(--text-muted);
+    }
+
+    .unzip-link-btn {
+      font-size: 12px;
+      font-weight: 650;
+      color: var(--cyan);
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(34, 211, 238, 0.1);
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      transition: all 180ms var(--ease);
+    }
+
+    .unzip-link-btn:hover {
+      background: rgba(34, 211, 238, 0.2);
+      color: #ffffff;
+    }
+
+    .inapp-warning {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin: 0 4px 28px;
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--text-dim);
+    }
+
+    .inapp-warning svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================================
+       5. SUBJECT CARDS GRID
+       ========================================================================= */
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: clamp(1.32rem, 2.6vw, 1.7rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-bottom: 56px;
+    }
+
+    @media (min-width: 680px) {
+      .cards-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 1040px) {
+      .cards-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .subject-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px;
+      border-radius: var(--radius-lg);
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      overflow: hidden;
+      transition: transform 200ms var(--ease), border-color 200ms var(--ease), background 200ms var(--ease);
+      --mx: 50%;
+      --my: 50%;
+    }
+
+    .subject-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(320px circle at var(--mx) var(--my), rgba(34, 211, 238, 0.2), transparent 68%);
+      opacity: 0;
+      transition: opacity 220ms ease;
+      pointer-events: none;
+    }
+
+    .subject-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+    }
+
+    .subject-card:hover::before {
+      opacity: 1;
+    }
+
+    .subject-card.is-solved {
+      border-color: rgba(52, 211, 153, 0.46);
+    }
+
+    .card-body {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .card-badges {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge-num, .badge-code {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--text-secondary);
+    }
+
+    .badge-num {
+      color: var(--cyan);
+      background: rgba(34, 211, 238, 0.1);
+      border-color: rgba(34, 211, 238, 0.25);
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: 750;
+      line-height: 1.28;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .card-date {
+      font-family: var(--font-mono);
+      font-size: 11.2px;
+      line-height: 1.45;
+      color: #bae6fd;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      margin-bottom: 10px;
+    }
+
+    .card-timer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      background: rgba(4, 6, 12, 0.78);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      margin-bottom: 16px;
+      font-family: var(--font-mono);
+    }
+
+    .ct-prefix {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      color: var(--text-muted);
+    }
+
+    .ct-value {
+      font-size: 12px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+    }
+
+    .ct-live {
+      color: var(--amber);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .ct-done {
+      color: var(--text-dim);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .card-actions {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .pdf-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .btn-pdf {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 8px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 650;
+      text-align: center;
+      transition: all 180ms var(--ease);
+    }
+
+    .btn-qp {
+      background: rgba(34, 211, 238, 0.14);
+      border: 1px solid rgba(34, 211, 238, 0.34);
+      color: #e0f2fe;
+    }
+
+    .btn-qp:hover {
+      background: rgba(34, 211, 238, 0.25);
+      border-color: var(--cyan);
+    }
+
+    .btn-ak {
+      background: rgba(167, 139, 250, 0.15);
+      border: 1px solid rgba(167, 139, 250, 0.36);
+      color: #f3e8ff;
+    }
+
+    .btn-ak:hover {
+      background: rgba(167, 139, 250, 0.26);
+      border-color: var(--violet);
+    }
+
+    .btn-solved {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 650;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      transition: all 180ms var(--ease);
+    }
+
+    .btn-solved:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+    }
+
+    .btn-solved.solved {
+      background: rgba(52, 211, 153, 0.14);
+      border-color: rgba(52, 211, 153, 0.45);
+      color: var(--emerald);
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: var(--radius-lg);
+      border: 1px dashed var(--border-strong);
+      color: var(--text-muted);
+      background: var(--bg-card);
+    }
+
+    /* =========================================================================
+       6. CHAPTER-WISE WEIGHTAGE SECTION
+       ========================================================================= */
+    .weightage-panel {
+      padding: 24px 20px;
+      margin-bottom: 52px;
+    }
+
+    @media (min-width: 768px) {
+      .weightage-panel { padding: 28px; }
+    }
+
+    .w-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 20px;
+    }
+
+    .w-tab {
+      padding: 8px 13px;
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      transition: all 180ms var(--ease);
+    }
+
+    .w-tab:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .w-tab.active {
+      color: #ffffff;
+      background: rgba(34, 211, 238, 0.16);
+      border-color: rgba(34, 211, 238, 0.52);
+    }
+
+    .w-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(5, 6, 10, 0.7);
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 12px;
+    }
+
+    .w-summary-badge {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--cyan);
+      background: rgba(34, 211, 238, 0.1);
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: rgba(5, 6, 10, 0.55);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 500px;
+      font-size: 0.9rem;
+    }
+
+    th {
+      text-align: left;
+      padding: 12px 16px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      background: rgba(15, 23, 42, 0.8);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    th.num, td.num {
+      text-align: center;
+      font-family: var(--font-mono);
+      width: 165px;
+    }
+
+    td {
+      padding: 11px 16px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+      color: var(--text-secondary);
+    }
+
+    tbody tr:last-child td { border-bottom: none; }
+
+    tfoot td {
+      padding: 12px 16px;
+      font-weight: 700;
+      color: #ffffff;
+      background: rgba(34, 211, 238, 0.08);
+      border-top: 1px solid rgba(34, 211, 238, 0.24);
+    }
+
+    .w-note {
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--text-dim);
+      font-style: italic;
+    }
+
+    /* =========================================================================
+       7. FOOTER
+       ========================================================================= */
+    .footer {
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 32px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-sig {
+      font-size: 1.3rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #ffffff, #bae6fd, #ddd6fe);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 13.5px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      transition: all 180ms var(--ease);
+    }
+
+    .contact-link:hover {
+      transform: translateY(-2px);
+      border-color: var(--cyan);
+      background: rgba(34, 211, 238, 0.14);
+    }
+
+    .utility-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 4px;
+    }
+
+    .util-btn {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .util-btn:hover { color: var(--cyan); }
+
+    /* =========================================================================
+       8. MODALS (TERMS GATE & HOW TO UNZIP)
+       ========================================================================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      background: rgba(2, 4, 10, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 220ms ease, visibility 220ms ease;
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 560px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 26px 22px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(160deg, rgba(16, 22, 40, 0.98), rgba(8, 11, 20, 0.99));
+      border: 1px solid rgba(34, 211, 238, 0.32);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.85);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .modal-title {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .modal-x {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-secondary);
+      font-size: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-x.hidden { display: none; }
+
+    .modal-sub {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    .terms-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(34, 211, 238, 0.08);
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .terms-drawer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 300ms var(--ease), margin-bottom 300ms var(--ease);
+    }
+
+    .terms-drawer.open {
+      max-height: 560px;
+      margin-bottom: 14px;
+    }
+
+    .terms-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(5, 6, 10, 0.78);
+      border: 1px solid var(--border-subtle);
+      font-size: 12.8px;
+      line-height: 1.52;
+      color: var(--text-secondary);
+    }
+
+    .terms-list strong { color: #ffffff; }
+
+    .agree-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      cursor: pointer;
+    }
+
+    .agree-row input {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    .modal-cta {
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 700;
+      color: #04070e;
+      background: linear-gradient(135deg, var(--cyan), #60a5fa, var(--violet));
+    }
+
+    .modal-cta:disabled {
+      opacity: 0.36;
+      cursor: not-allowed;
+      filter: grayscale(0.5);
+    }
+
+    .unzip-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 12px 0 18px;
+    }
+
+    @media (min-width: 480px) {
+      .unzip-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .unzip-card {
+      padding: 13px 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(5, 6, 10, 0.78);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .unzip-card h4 {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 5px;
+    }
+
+    .unzip-card p {
+      font-size: 12.6px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* =========================================================================
+       9. FLOATING EXAM TIMER PILL & TOAST
+       ========================================================================= */
+    .et-widget {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 900;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .et-panel {
+      width: min(300px, calc(100vw - 36px));
+      padding: 16px;
+      border-radius: var(--radius-lg);
+      background: rgba(10, 14, 26, 0.95);
+      border: 1px solid rgba(34, 211, 238, 0.34);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.85);
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .et-panel.open { display: flex; }
+
+    .et-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .et-head span {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+
+    .et-time {
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 2rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+    }
+
+    .et-presets {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+
+    .et-preset {
+      padding: 7px 4px;
+      border-radius: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .et-preset small {
+      font-family: var(--font-sans);
+      font-size: 9.5px;
+      color: var(--text-dim);
+    }
+
+    .et-preset.active {
+      background: rgba(34, 211, 238, 0.18);
+      border-color: rgba(34, 211, 238, 0.55);
+      color: #ffffff;
+    }
+
+    .et-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .et-start, .et-reset {
+      padding: 9px;
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .et-start {
+      background: linear-gradient(135deg, var(--cyan), #60a5fa);
+      color: #04070e;
+    }
+
+    .et-start.running {
+      background: linear-gradient(135deg, var(--amber), #f59e0b);
+    }
+
+    .et-reset {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+    }
+
+    .et-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(10, 14, 26, 0.94);
+      border: 1px solid rgba(34, 211, 238, 0.48);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #ffffff;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.78);
+    }
+
+    .et-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+    }
+
+    .et-pill.running .et-dot {
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+      animation: pulseDot 1.2s ease-in-out infinite;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 84px;
+      left: 50%;
+      transform: translateX(-50%) translateY(14px);
+      z-index: 1200;
+      padding: 11px 20px;
+      border-radius: var(--radius-pill);
+      background: rgba(13, 19, 34, 0.96);
+      border: 1px solid rgba(52, 211, 153, 0.5);
+      color: var(--emerald);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: all 220ms var(--ease);
+    }
+
+    .toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-cyan"></div>
+    <div class="orb orb-violet"></div>
+    <div class="orb orb-emerald"></div>
+  </div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <!-- GitHub Pages folder layout required:
+       - index.html
+       - pdfs/ (renamed from "HSC Papers", containing the 18 PDFs)
+       - zips/ (renamed from "DM27_Zips", containing the 7 .zip packs) -->
+
+  <!-- FIRST-VIEW TERMS & CONDITIONS GATE MODAL -->
+  <div id="termsModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="termsTitle" class="modal-title">Before You Enter the DM-27 Vault</h2>
+        <button id="termsCloseBtn" type="button" class="modal-x hidden" aria-label="Close terms">&times;</button>
+      </div>
+      <p class="modal-sub">Do you agree to the Terms &amp; Conditions listed for these papers?</p>
+
+      <button id="termsToggleBtn" type="button" class="terms-toggle" aria-expanded="false" aria-controls="termsDrawer">
+        <span>Read Terms &amp; Conditions (Only 6 Points)</span>
+        <span id="termsArrow">&#9662;</span>
+      </button>
+
+      <div id="termsDrawer" class="terms-drawer">
+        <ol class="terms-list">
+          <li><strong>1. Not Official / Not Leaked:</strong> Original practice papers compiled from a 5-year MSBSHSE board audit (2022–2026), not official or leaked board papers.</li>
+          <li><strong>2. Information Technology (97) Note:</strong> Conducted 100% online with no official board PYQs; built strictly from the official Balbharati textbook.</li>
+          <li><strong>3. Official Timetable Finality:</strong> Verify final exam dates, times, and IT online slots on your junior college printed notice board and hall ticket.</li>
+          <li><strong>4. Textbook Authority:</strong> Official Maharashtra State Board (Balbharati) textbooks and board marking schemes remain the final academic authority.</li>
+          <li><strong>5. Solve Honestly First:</strong> Attempt each full paper under strict exam timing before opening the Model Answer Key.</li>
+          <li><strong>6. Credit &amp; Zero Liability:</strong> Free for personal study and peer sharing with credit to &ldquo;The Author:- Daksh Mata&rdquo;. No liability is assumed for exam outcomes.</li>
+        </ol>
+      </div>
+
+      <label class="agree-row" for="termsCheckbox">
+        <input id="termsCheckbox" type="checkbox" />
+        <span>I agree to these Terms &amp; Conditions (I won't see this pop-up again on this device).</span>
+      </label>
+
+      <button id="termsEnterBtn" type="button" class="modal-cta" disabled>I Agree — Enter the Vault</button>
+    </div>
+  </div>
+
+  <!-- HOW TO UNZIP MODAL -->
+  <div id="unzipModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="unzipTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="unzipTitle" class="modal-title">How to Unzip Your Pack</h2>
+        <button id="unzipCloseBtn" type="button" class="modal-x" aria-label="Close unzip guide">&times;</button>
+      </div>
+      <p class="modal-sub">Extract the downloaded <strong>.zip</strong> archive to open all included PDFs:</p>
+      <div class="unzip-grid">
+        <div class="unzip-card">
+          <h4>Android</h4>
+          <p>Open <strong>Files by Google</strong> or <strong>My Files</strong> → tap the downloaded <code>.zip</code> file → tap <strong>Extract</strong>.</p>
+        </div>
+        <div class="unzip-card">
+          <h4>iPhone / iPad</h4>
+          <p>Open the <strong>Files</strong> app → <strong>Downloads</strong> → tap the <code>.zip</code> once and iOS extracts it automatically.</p>
+        </div>
+        <div class="unzip-card">
+          <h4>Windows</h4>
+          <p>Right-click the <code>.zip</code> file in <strong>Downloads</strong> → choose <strong>Extract All...</strong> → click <strong>Extract</strong>.</p>
+        </div>
+        <div class="unzip-card">
+          <h4>Mac</h4>
+          <p>Double-click the <code>.zip</code> file in <strong>Finder</strong> to unzip it into a folder automatically.</p>
+        </div>
+      </div>
+      <button id="unzipDoneBtn" type="button" class="modal-cta">Got It — Back to Vault</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- HERO SECTION -->
+    <header class="hero">
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        <span>MAHARASHTRA STATE BOARD · HSC 2027</span>
+      </div>
+      <h1 class="hero-title">DM-27 VAULT</h1>
+      <p class="hero-tagline">9 Core Subjects · 18 Board-Ready PDFs · Curated by Daksh Mata</p>
+
+      <div class="glass master-timer-card">
+        <div class="master-timer-heading">
+          COUNTDOWN TO PAPER 1: <strong>ENGLISH (01) · MON, 08 FEB 2027 · 11:00 AM IST</strong>
+        </div>
+
+        <div id="masterStatusBanner" class="master-status-banner"></div>
+
+        <div id="masterCdGrid" class="cd-grid" aria-live="polite">
+          <div class="cd-box"><span id="mDays" class="cd-num">00</span><span class="cd-lbl">Days</span></div>
+          <div class="cd-box"><span id="mHours" class="cd-num">00</span><span class="cd-lbl">Hours</span></div>
+          <div class="cd-box"><span id="mMins" class="cd-num">00</span><span class="cd-lbl">Minutes</span></div>
+          <div class="cd-box"><span id="mSecs" class="cd-num">00</span><span class="cd-lbl">Seconds</span></div>
+        </div>
+
+        <p class="timetable-note">
+          Note: Per the official Maharashtra State Board timetable, the final printed schedule issued to your junior college before the exams is the sole authoritative timetable. Verify your exact dates, times, and IT online slot on your college notice board and hall ticket.
+        </p>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#papersSection" class="btn-primary">Jump to Papers</a>
+        <button type="button" class="btn-secondary" data-share-btn>Share Vault</button>
+      </div>
+
+      <div class="progress-card">
+        <div class="progress-top">
+          <span>OVERALL PROGRESS</span>
+          <strong id="progressText">0 / 9 Completed</strong>
+        </div>
+        <div class="progress-track">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+        <p class="local-save-note">Saved only on this browser/device — Incognito/private tabs or clearing site data resets it.</p>
+      </div>
+    </header>
+
+    <!-- FINAL NOTE FROM THE AUTHOR -->
+    <section class="author-note" aria-label="A Final Note from The Author">
+      <div class="author-note-head">
+        <h2>A Final Note from The Author</h2>
+        <span class="note-tag">SIGNING OFF</span>
+      </div>
+      <p>Yo whats up guys? its been a long journey since I started making PDFs in 11th STD, it all started with efficient preparation for myself but turned into something memorable for me; This is my last work as "The Author" It was pretty fun doing this stuff, but everything has an end... This era of "The Author" also ends here with the last PDFs for HSC boards itself.</p>
+      <p>This website is the last proof of "The Author" which also marks the end of it. But that doesn't mean its an end for me, for anyone who wants to stay in touch with me or wants to contact me... Just go to the bottom of this web, you will see my insta ID and my email ID. May everyone of you reading this pass comfortably and thrive for those prepared well. And a friendly reminder, our life is much bigger and we all have much things to experience, so don't let a bad score have you in regret, as for your parents... it will be a one time thing because they love you above anything else. Best regards, Author signing off 🫡</p>
+      <div class="author-note-sig">— The Author:- Daksh Mata</div>
+    </section>
+
+    <!-- SEARCH & SUBJECT GROUP FILTERS -->
+    <section id="papersSection" class="glass controls-panel" aria-label="Search and Subject Filters">
+      <div class="search-row">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="searchInput" type="text" class="search-input" placeholder="Search subject or code (e.g., Physics, 54, D-9, IT)..." autocomplete="off" />
+        </div>
+        <div id="matchCount" class="match-count">Showing 9 of 9 subjects</div>
+      </div>
+
+      <div>
+        <div class="filter-label">Filter by Subject Group</div>
+        <div class="chip-toolbar">
+          <div id="filterChips" class="chip-row"></div>
+          <button id="howToBtn" type="button" class="how-to-pill" aria-expanded="false" aria-controls="quickStartStrip">How to use?</button>
+        </div>
+        <div id="quickStartStrip" class="quick-start-strip">
+          1. Pick your Subject Group chip (or grab its .zip pack). &bull; 2. Start the Exam Timer pill (bottom-right) and finish the Question Paper before opening the Model Answer Key. &bull; 3. Tick Mark Solved &mdash; progress saves automatically in this browser.
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTEXT-AWARE .ZIP GROUP PACK DOWNLOAD BAR -->
+    <section class="pack-bar" aria-label="Subject Group ZIP Pack">
+      <div class="pack-top">
+        <div>
+          <div class="pack-title-row">
+            <h3 id="packTitle" class="pack-title">All Subjects Pack</h3>
+            <span id="packBadge" class="pack-badge">18 PDFs · .ZIP</span>
+          </div>
+          <p id="packIncludes" class="pack-includes">Includes: English, Physics, Chemistry, Mathematics &amp; Statistics, Biology, Computer Science Paper-I, Computer Science Paper-II, Information Technology (IT), Psychology</p>
+        </div>
+        <a id="packDownloadBtn" href="zips/DM27_Full_Vault.zip" download="DM27_Full_Vault.zip" class="pack-dl-btn">
+          Download All Subjects Pack (18 PDFs · .zip)
+        </a>
+      </div>
+      <div class="pack-helper">
+        <span>Note: This downloads a single .zip archive. Unzip / extract it after downloading to access all PDFs.</span>
+        <button id="openUnzipBtn" type="button" class="unzip-link-btn">How to unzip?</button>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM / WHATSAPP IN-APP BROWSER WARNING -->
+    <div class="inapp-warning">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"></circle>
+        <line x1="12" y1="16" x2="12" y2="12"></line>
+        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+      </svg>
+      <span>Opening from Instagram or WhatsApp? Tap &#8942; &rarr; Open in Chrome / Safari so downloads and saved checkmarks stick.</span>
+    </div>
+
+    <!-- SUBJECT CARDS GRID -->
+    <section aria-label="Subject Question Papers and Model Answer Keys">
+      <div class="section-head">
+        <h2 class="section-title">Practice Papers &amp; Model Keys</h2>
+      </div>
+      <div id="cardsGrid" class="cards-grid"></div>
+    </section>
+
+    <!-- OFFICIAL HSC MARKS & CHAPTER WEIGHTAGE -->
+    <section class="glass weightage-panel" aria-label="Official HSC Marks and Chapter Weightage">
+      <div class="section-head" style="margin-bottom: 4px;">
+        <h2 class="section-title">Official HSC Marks &amp; Chapter Weightage</h2>
+      </div>
+      <div id="weightageTabs" class="w-tabs" role="tablist"></div>
+      <div class="w-summary">
+        <h3 id="wTitle">Physics (54)</h3>
+        <span id="wMeta" class="w-summary-badge">70 Theory / 98 With Options</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Chapter / Unit</th>
+              <th class="num">Marks Without Options</th>
+              <th class="num">Marks With Options</th>
+            </tr>
+          </thead>
+          <tbody id="wBody"></tbody>
+          <tfoot id="wFoot"></tfoot>
+        </table>
+      </div>
+      <p class="w-note">Note: Exact chapter-wise splits reflect standard MSBSHSE blueprints; minor variations can occur.</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-sig">The Author:- Daksh Mata</div>
+      <div class="contact-row">
+        <a id="igLink" href="#" target="_blank" rel="noopener noreferrer" class="contact-link">@yourdarklight19</a>
+        <a href="mailto:dakshhmata@gmail.com" class="contact-link">dakshhmata@gmail.com</a>
+      </div>
+      <div class="utility-row">
+        <button type="button" class="util-btn" data-share-btn>Share Vault</button>
+        <button id="footerTermsBtn" type="button" class="util-btn">View Terms</button>
+        <button id="footerUnzipBtn" type="button" class="util-btn">How to unzip?</button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- FLOATING COLLAPSIBLE EXAM TIMER PILL -->
+  <aside class="et-widget" aria-label="Exam Timer">
+    <div id="etPanel" class="et-panel">
+      <div class="et-head">
+        <span>Exam Timer</span>
+        <button id="etCollapseBtn" type="button" class="modal-x" aria-label="Collapse timer">&minus;</button>
+      </div>
+      <div id="etDisplay" class="et-time">03:00:00</div>
+      <div class="et-presets">
+        <button type="button" class="et-preset active" data-seconds="10800"><span>3:00:00</span><small>Board</small></button>
+        <button type="button" class="et-preset" data-seconds="9000"><span>2:30:00</span><small>IT Online</small></button>
+        <button type="button" class="et-preset" data-seconds="3600"><span>1:00:00</span><small>Sprint</small></button>
+      </div>
+      <div class="et-btns">
+        <button id="etStartBtn" type="button" class="et-start">Start</button>
+        <button id="etResetBtn" type="button" class="et-reset">Reset</button>
+      </div>
+    </div>
+    <button id="etPill" type="button" class="et-pill" aria-expanded="false" aria-controls="etPanel">
+      <span class="et-dot"></span>
+      <span id="etPillText">03:00:00</span>
+    </button>
+  </aside>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Dynamic Instagram link assignment at runtime
+      const IG_HANDLE = 'yourdarklight19';
+      const igAnchor = document.getElementById('igLink');
+      if (igAnchor) {
+        const igUrl = 'https://' + 'inst' + 'agram.com/' + IG_HANDLE;
+        igAnchor.href = igUrl;
+        igAnchor.textContent = '@' + IG_HANDLE;
+      }
+
+      // =======================================================================
+      // DATA: EXACT 9 SUBJECTS & EXACT PDF FILENAMES (URL-ENCODED ON RENDER)
+      // =======================================================================
+      const SUBJECTS = [
+        {
+          id: 1,
+          name: 'English',
+          code: '01',
+          dateLabel: 'Mon, 08 Feb 2027 · 11:00 AM – 2:00 PM',
+          startISO: '2027-02-08T11:00:00+05:30',
+          endISO: '2027-02-08T14:00:00+05:30',
+          timerPrefix: 'STARTS IN',
+          qpFile: 'HSC English (01) 2027 High-Probability Paper \u2014 Daksh Mata.pdf',
+          akFile: 'HSC English (01) 2027 Model Answer Key \u2014 Daksh Mata.pdf'
+        },
+        {
+          id: 2,
+          name: 'Physics',
+          code: '54',
+          dateLabel: 'Fri, 12 Feb 2027 · 11:00 AM – 2:00 PM',
+          startISO: '2027-02-12T11:00:00+05:30',
+          endISO: '2027-02-12T14:00:00+05:30',
+          timerPrefix: 'STARTS IN',
+          qpFile: 'HSC Physics (54) 2027 High-Probability Paper \u2014 Daksh Mata.pdf',
+          akFile: 'HSC Physics (54) 2027 Model Answer Key \u2014 Daksh Mata.pdf'
+        },
+        {
+          id: 3,
+          name: 'Chemistry',
+          code: '55',
+          dateLabel: 'Tue, 16 Feb 2027 · 11:00 AM – 2:00 PM',
+          startISO: '2027-02-16T11:00:00+05:30',
+          endISO: '2027-02-16T14:00:00+05:30',
+          timerPrefix: 'STARTS IN',
+          qpFile: 'HSC Chemistry (55) 2027 High-Probability Paper \u2014 Daksh Mata.pdf',
+          akFile: 'HSC Chemistry (55) 2027 Model Answer Key \u2014 Daksh Mata.pdf'
+        },
+        {
+          id: 4,
+          name: 'Mathematics & Statistics',
+          code: '40',
+          dateLabel: 'Sat, 20 Feb 2027 · 11:00 AM – 2:00 PM',
+          startISO: '2027-02-20T11:00:00+05:30',
+          endISO: '2027-02-20T14:00:00+05:30',
+          timerPrefix: 'STARTS IN',
+          qpFile: 'HSC Mathematics & Statistics (40) 2027 High-Probability Paper \u2014 Daksh Mata.pdf',
+          akFile: 'HSC Mathematics & Statistics (40) 2027 Model Answer Key \u2014 Daksh Mata.pdf'
+        },
+        {
+          id: 5,
+          name: 'Biology',
+          code: '56',
+          dateLabel: 'Tue, 23 Feb 2027 · 11:00 AM – 2:00 PM',
+          startISO: '2027-02-23T11:00:00+05:30',
+          endISO: '2027-02-23T14:00:00+05:30',
+          timerPrefix: 'STARTS IN',
+          qpFile: 'HSC Biology (56) 2027 Probable Paper.pdf',
+          akFile: 'HSC Biology (56) 2027 Model Answer Key.pdf'
+        },
+        {
+          id: 6,
+          name: 'Computer Science Paper-I',
+          code: 'D9-I',
+          dateLabel: 'Tue, 02 Mar 2027 · 3:00 PM – 6:00 PM',
+          startISO: '2027-03-02T15:00:00+05:30',
+          endISO: '2027-03-02T18:00:00+05:30',
+          timerPrefix: 'STARTS IN',
+          qpFile: 'HSC Computer Science Paper-I (D-9) 2027 High-Probability Paper \u2014 Daksh Mata.pdf',
+          akFile: 'HSC Computer Science Paper-I (D-9) 2027 Model Answer Key \u2014 Daksh Mata.pdf'
+        },
+        {
+          id: 7,
+          name: 'Computer Science Paper-II',
+          code: 'D9-II',
+          dateLabel: 'Thu, 04 Mar 2027 · 3:00 PM – 6:00 PM',
+          startISO: '2027-03-04T15:00:00+05:30',
+          endISO: '2027-03-04T18:00:00+05:30',
+          timerPrefix: 'STARTS IN',
+          qpFile: 'HSC Computer Science Paper-II (D-9) 2027 High-Probability Paper \u2014 Daksh Mata.pdf',
+          akFile: 'HSC Computer Science Paper-II (D-9) 2027 Model Answer Key \u2014 Daksh Mata.pdf'
+        },
+        {
+          id: 8,
+          name: 'Information Technology (IT)',
+          code: '97',
+          dateLabel: '12, 13 & 15 Mar 2027 (Online) · 11:00 AM – 1:30 PM / 3:00 PM – 5:30 PM',
+          startISO: '2027-03-12T11:00:00+05:30',
+          endISO: '2027-03-15T17:30:00+05:30',
+          timerPrefix: 'WINDOW OPENS IN',
+          qpFile: 'HSC Information Technology (97) 2027 Practice Paper.pdf',
+          akFile: 'HSC Information Technology (97) 2027 Model Answer Key.pdf'
+        },
+        {
+          id: 9,
+          name: 'Psychology',
+          code: '48',
+          dateLabel: 'Sat, 27 Feb 2027 · 11:00 AM – 2:00 PM',
+          startISO: '2027-02-27T11:00:00+05:30',
+          endISO: '2027-02-27T14:00:00+05:30',
+          timerPrefix: 'STARTS IN',
+          qpFile: 'HSC Psychology (48) 2027 Probable Paper.pdf',
+          akFile: 'HSC Psychology (48) 2027 Model Answer Key.pdf'
+        }
+      ];
+
+      // SINGLE SUBJECT_GROUPS CONSTANT
+      const SUBJECT_GROUPS = [
+        { id: 'all', label: 'All Subjects', subjects: [1,2,3,4,5,6,7,8,9], pdfCount: 18, zipPath: 'zips/DM27_Full_Vault.zip', zipName: 'DM27_Full_Vault.zip', packTitle: 'All Subjects Pack' },
+        { id: 'pcm_cs', label: 'PCM + CS', subjects: [1,2,3,4,6,7], pdfCount: 12, zipPath: 'zips/DM27_PCM_CS.zip', zipName: 'DM27_PCM_CS.zip', packTitle: 'PCM + CS Pack' },
+        { id: 'pcm_it', label: 'PCM + IT', subjects: [1,2,3,4,8], pdfCount: 10, zipPath: 'zips/DM27_PCM_IT.zip', zipName: 'DM27_PCM_IT.zip', packTitle: 'PCM + IT Pack' },
+        { id: 'pcmb', label: 'PCMB', subjects: [1,2,3,4,5], pdfCount: 10, zipPath: 'zips/DM27_PCMB.zip', zipName: 'DM27_PCMB.zip', packTitle: 'PCMB Pack' },
+        { id: 'pcmb_it_psycho', label: 'PCMB + IT + Psycho', subjects: [1,2,3,4,5,8,9], pdfCount: 14, zipPath: 'zips/DM27_PCMB_IT_Psycho.zip', zipName: 'DM27_PCMB_IT_Psycho.zip', packTitle: 'PCMB + IT + Psycho Pack' },
+        { id: 'pcb_psycho', label: 'PCB + Psycho', subjects: [1,2,3,5,9], pdfCount: 10, zipPath: 'zips/DM27_PCB_Psycho.zip', zipName: 'DM27_PCB_Psycho.zip', packTitle: 'PCB + Psycho Pack' },
+        { id: 'pcb_it', label: 'PCB + IT', subjects: [1,2,3,5,8], pdfCount: 10, zipPath: 'zips/DM27_PCB_IT.zip', zipName: 'DM27_PCB_IT.zip', packTitle: 'PCB + IT Pack' }
+      ];
+
+      const WEIGHTAGE = [
+        {
+          id: 2,
+          tab: 'Physics (54)',
+          title: 'Physics (54)',
+          meta: '70 Theory / 98 With Options',
+          totalWithout: '70',
+          totalWith: '98',
+          rows: [
+            ['Rotational Dynamics', '5', '7'],
+            ['Mechanical Properties of Fluids', '5', '7'],
+            ['KTG & Radiation', '5', '7'],
+            ['Thermodynamics', '5', '7'],
+            ['Oscillations', '4', '5'],
+            ['Superposition of Waves', '4', '6'],
+            ['Wave Optics', '5', '7'],
+            ['Electrostatics', '4', '6'],
+            ['Current Electricity', '4', '6'],
+            ['Magnetic Fields due to Electric Current', '4', '6'],
+            ['Magnetic Materials', '4', '5'],
+            ['Electromagnetic Induction', '5', '7'],
+            ['AC Circuits', '4', '6'],
+            ['Dual Nature of Radiation & Matter', '4', '5'],
+            ['Structure of Atoms & Nuclei', '4', '6'],
+            ['Semiconductor Devices', '4', '5']
+          ]
+        },
+        {
+          id: 3,
+          tab: 'Chemistry (55)',
+          title: 'Chemistry (55)',
+          meta: '70 Theory / 98 With Options',
+          totalWithout: '70',
+          totalWith: '98',
+          rows: [
+            ['Solid State', '3', '5'],
+            ['Solutions', '4', '6'],
+            ['Ionic Equilibria', '4', '6'],
+            ['Chemical Thermodynamics', '6', '8'],
+            ['Electrochemistry', '5', '7'],
+            ['Chemical Kinetics', '4', '6'],
+            ['Elements of Groups 16, 17 & 18', '6', '8'],
+            ['Transition & Inner Transition Elements', '6', '8'],
+            ['Coordination Compounds', '5', '7'],
+            ['Halogen Derivatives', '5', '7'],
+            ['Alcohols, Phenols & Ethers', '4', '6'],
+            ['Aldehydes, Ketones & Carboxylic Acids', '6', '8'],
+            ['Amines', '3', '4'],
+            ['Biomolecules', '3', '4'],
+            ['Introduction to Polymer Chemistry', '3', '4'],
+            ['Green Chemistry & Nanochemistry', '3', '4']
+          ]
+        },
+        {
+          id: 4,
+          tab: 'Maths (40)',
+          title: 'Mathematics & Statistics (40)',
+          meta: '80 Theory / 112 With Options',
+          totalWithout: '80',
+          totalWith: '112',
+          rows: [
+            ['Mathematical Logic', '6', '8'],
+            ['Matrices', '4', '6'],
+            ['Trigonometric Functions', '7', '10'],
+            ['Pair of Straight Lines', '4', '6'],
+            ['Vectors', '8', '12'],
+            ['Line and Plane', '7', '10'],
+            ['Linear Programming', '3', '4'],
+            ['Differentiation', '6', '9'],
+            ['Applications of Derivatives', '6', '9'],
+            ['Indefinite Integration', '7', '10'],
+            ['Definite Integration', '4', '6'],
+            ['Application of Definite Integration', '3', '4'],
+            ['Differential Equations', '6', '8'],
+            ['Probability Distributions', '4', '5'],
+            ['Binomial Distribution', '4', '5']
+          ]
+        },
+        {
+          id: 5,
+          tab: 'Biology (56)',
+          title: 'Biology (56)',
+          meta: '70 Theory / 98 With Options',
+          totalWithout: '70',
+          totalWith: '98',
+          rows: [
+            ['Reproduction in Lower & Higher Plants', '6', '8'],
+            ['Reproduction in Lower & Higher Animals', '6', '8'],
+            ['Inheritance & Variation', '4', '6'],
+            ['Molecular Basis of Inheritance', '4', '6'],
+            ['Origin & Evolution of Life', '4', '6'],
+            ['Plant Water Relation', '5', '7'],
+            ['Plant Growth & Mineral Nutrition', '5', '7'],
+            ['Respiration & Circulation', '7', '10'],
+            ['Control & Coordination', '8', '11'],
+            ['Human Health & Diseases', '3', '4'],
+            ['Enhancement of Food Production', '4', '6'],
+            ['Biotechnology', '5', '7'],
+            ['Organisms & Populations', '3', '4'],
+            ['Ecosystems & Energy Flow', '3', '4'],
+            ['Biodiversity, Conservation & Environmental Issues', '3', '4']
+          ]
+        },
+        {
+          id: 1,
+          tab: 'English (01)',
+          title: 'English (01)',
+          meta: '80 Theory',
+          totalWithout: '80',
+          totalWith: '80',
+          rows: [
+            ['Section I Prose', '34', '34'],
+            ['Section II Poetry', '14', '14'],
+            ['Section III Writing Skills', '16', '16'],
+            ['Section IV Literary Genre — Novel', '16', '16']
+          ]
+        },
+        {
+          id: 6,
+          tab: 'CS 1 (D9-I)',
+          title: 'Computer Science 1 (D9-I)',
+          meta: '50 Theory',
+          totalWithout: '50',
+          totalWith: 'Refer Blueprint',
+          rows: [
+            ['Operating System', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Data Structures', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['C++ Programming', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['HTML & Web Designing', 'Unit Core', 'Refer textbook / board blueprint']
+          ]
+        },
+        {
+          id: 7,
+          tab: 'CS 2 (D9-II)',
+          title: 'Computer Science 2 (D9-II)',
+          meta: '50 Theory',
+          totalWithout: '50',
+          totalWith: 'Refer Blueprint',
+          rows: [
+            ['Introduction to Microprocessors & Organization of 8085', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Instruction Set & Programming of 8085', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Introduction to Intel x86 Family', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Introduction to Microcontroller', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Networking Technology', 'Unit Core', 'Refer textbook / board blueprint']
+          ]
+        },
+        {
+          id: 8,
+          tab: 'IT (97)',
+          title: 'Information Technology (97)',
+          meta: '80 Online Exam',
+          totalWithout: '80',
+          totalWith: 'Online Format',
+          rows: [
+            ['Advanced Web Designing', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Digital Marketing', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Computerised Accounting with GST', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['E-Commerce & E-Governance', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Database Concepts (LibreOffice Base)', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Enterprise Resource Planning (ERP)', 'Unit Core', 'Refer textbook / board blueprint']
+          ]
+        },
+        {
+          id: 9,
+          tab: 'Psychology (48)',
+          title: 'Psychology (48)',
+          meta: '80 Theory',
+          totalWithout: '80',
+          totalWith: 'Refer Blueprint',
+          rows: [
+            ['Psychology: A Scientific Discipline', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Intelligence', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Personality', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Cognitive Processes', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Emotions', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Psychological Disorders', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['First Aid in Mental Health', 'Unit Core', 'Refer textbook / board blueprint'],
+            ['Positive Psychology', 'Unit Core', 'Refer textbook / board blueprint']
+          ]
+        }
+      ];
+
+      // =======================================================================
+      // STORAGE & STATE
+      // =======================================================================
+      const TERMS_KEY = 'dm27_terms_agreed';
+      const SOLVED_KEY = 'dm27_solved_ids';
+
+      let activeGroupId = 'all';
+      let searchTerm = '';
+      let activeWeightageId = 2;
+      let solvedSet = new Set();
+
+      function readStorage(key) {
+        try { return localStorage.getItem(key); } catch (err) { return null; }
+      }
+
+      function writeStorage(key, val) {
+        try { localStorage.setItem(key, val); } catch (err) {}
+      }
+
+      function loadSolved() {
+        const raw = readStorage(SOLVED_KEY);
+        if (!raw) return;
+        try {
+          const arr = JSON.parse(raw);
+          if (Array.isArray(arr)) solvedSet = new Set(arr);
+        } catch (err) {
+          solvedSet = new Set();
+        }
+      }
+
+      function saveSolved() {
+        writeStorage(SOLVED_KEY, JSON.stringify(Array.from(solvedSet)));
+      }
+
+      // =======================================================================
+      // DOM REFERENCES
+      // =======================================================================
+      const termsModal = document.getElementById('termsModal');
+      const termsCloseBtn = document.getElementById('termsCloseBtn');
+      const termsToggleBtn = document.getElementById('termsToggleBtn');
+      const termsDrawer = document.getElementById('termsDrawer');
+      const termsArrow = document.getElementById('termsArrow');
+      const termsCheckbox = document.getElementById('termsCheckbox');
+      const termsEnterBtn = document.getElementById('termsEnterBtn');
+      const footerTermsBtn = document.getElementById('footerTermsBtn');
+
+      const unzipModal = document.getElementById('unzipModal');
+      const unzipCloseBtn = document.getElementById('unzipCloseBtn');
+      const unzipDoneBtn = document.getElementById('unzipDoneBtn');
+      const openUnzipBtn = document.getElementById('openUnzipBtn');
+      const footerUnzipBtn = document.getElementById('footerUnzipBtn');
+
+      const howToBtn = document.getElementById('howToBtn');
+      const quickStartStrip = document.getElementById('quickStartStrip');
+
+      const mDays = document.getElementById('mDays');
+      const mHours = document.getElementById('mHours');
+      const mMins = document.getElementById('mMins');
+      const mSecs = document.getElementById('mSecs');
+      const masterCdGrid = document.getElementById('masterCdGrid');
+      const masterStatusBanner = document.getElementById('masterStatusBanner');
+
+      const progressText = document.getElementById('progressText');
+      const progressFill = document.getElementById('progressFill');
+
+      const searchInput = document.getElementById('searchInput');
+      const matchCount = document.getElementById('matchCount');
+      const filterChips = document.getElementById('filterChips');
+
+      const packTitle = document.getElementById('packTitle');
+      const packBadge = document.getElementById('packBadge');
+      const packIncludes = document.getElementById('packIncludes');
+      const packDownloadBtn = document.getElementById('packDownloadBtn');
+
+      const cardsGrid = document.getElementById('cardsGrid');
+
+      const weightageTabs = document.getElementById('weightageTabs');
+      const wTitle = document.getElementById('wTitle');
+      const wMeta = document.getElementById('wMeta');
+      const wBody = document.getElementById('wBody');
+      const wFoot = document.getElementById('wFoot');
+
+      const etPanel = document.getElementById('etPanel');
+      const etPill = document.getElementById('etPill');
+      const etPillText = document.getElementById('etPillText');
+      const etCollapseBtn = document.getElementById('etCollapseBtn');
+      const etDisplay = document.getElementById('etDisplay');
+      const etStartBtn = document.getElementById('etStartBtn');
+      const etResetBtn = document.getElementById('etResetBtn');
+      const etPresetBtns = document.querySelectorAll('[data-seconds]');
+
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('show');
+        }, 2600);
+      }
+
+      // =======================================================================
+      // MODALS: TERMS GATE & HOW TO UNZIP
+      // =======================================================================
+      function isTermsAgreed() {
+        return readStorage(TERMS_KEY) === 'true';
+      }
+
+      function syncBodyLock() {
+        const anyOpen = termsModal.classList.contains('open') || unzipModal.classList.contains('open');
+        document.body.classList.toggle('modal-open', anyOpen);
+      }
+
+      function openTerms(isGate) {
+        const agreed = isTermsAgreed();
+        termsCloseBtn.classList.toggle('hidden', isGate && !agreed);
+        if (!isGate && agreed) {
+          termsCheckbox.checked = true;
+          termsEnterBtn.disabled = false;
+          termsEnterBtn.textContent = 'Close Terms & Return';
+        } else {
+          termsCheckbox.checked = false;
+          termsEnterBtn.disabled = true;
+          termsEnterBtn.textContent = 'I Agree — Enter the Vault';
+        }
+        termsModal.classList.add('open');
+        syncBodyLock();
+      }
+
+      function closeTerms() {
+        termsModal.classList.remove('open');
+        syncBodyLock();
+      }
+
+      termsToggleBtn.addEventListener('click', function () {
+        const open = termsDrawer.classList.toggle('open');
+        termsToggleBtn.setAttribute('aria-expanded', String(open));
+        termsArrow.innerHTML = open ? '&#9652;' : '&#9662;';
+      });
+
+      termsCheckbox.addEventListener('change', function () {
+        termsEnterBtn.disabled = !termsCheckbox.checked;
+      });
+
+      termsEnterBtn.addEventListener('click', function () {
+        if (!termsCheckbox.checked) return;
+        writeStorage(TERMS_KEY, 'true');
+        closeTerms();
+      });
+
+      termsCloseBtn.addEventListener('click', function () {
+        if (isTermsAgreed()) closeTerms();
+      });
+
+      footerTermsBtn.addEventListener('click', function () {
+        openTerms(false);
+      });
+
+      function openUnzip() {
+        unzipModal.classList.add('open');
+        syncBodyLock();
+      }
+
+      function closeUnzip() {
+        unzipModal.classList.remove('open');
+        syncBodyLock();
+      }
+
+      openUnzipBtn.addEventListener('click', openUnzip);
+      footerUnzipBtn.addEventListener('click', openUnzip);
+      unzipCloseBtn.addEventListener('click', closeUnzip);
+      unzipDoneBtn.addEventListener('click', closeUnzip);
+
+      unzipModal.addEventListener('click', function (e) {
+        if (e.target === unzipModal) closeUnzip();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        if (unzipModal.classList.contains('open')) closeUnzip();
+        else if (termsModal.classList.contains('open') && isTermsAgreed()) closeTerms();
+      });
+
+      // =======================================================================
+      // COLLAPSIBLE 1-LINE QUICK-START STRIP ("How to use?")
+      // =======================================================================
+      howToBtn.addEventListener('click', function () {
+        const open = quickStartStrip.classList.toggle('open');
+        howToBtn.setAttribute('aria-expanded', String(open));
+      });
+
+      // =======================================================================
+      // PROGRESS BAR
+      // =======================================================================
+      function updateProgress() {
+        const count = solvedSet.size;
+        const pct = Math.round((count / SUBJECTS.length) * 100);
+        progressText.textContent = count + ' / ' + SUBJECTS.length + ' Completed';
+        progressFill.style.width = pct + '%';
+      }
+
+      // =======================================================================
+      // FILTER CHIPS, PACK BAR & SEARCH (SINGLE LISTENER EACH)
+      // =======================================================================
+      let packResetTimer = null;
+
+      function renderChips() {
+        filterChips.innerHTML = SUBJECT_GROUPS.map(function (g) {
+          return '<button type="button" class="chip' + (g.id === activeGroupId ? ' active' : '') + '" data-group="' + g.id + '">' + g.label + '</button>';
+        }).join('');
+      }
+
+      function updatePackBar() {
+        const grp = SUBJECT_GROUPS.find(function (g) { return g.id === activeGroupId; }) || SUBJECT_GROUPS[0];
+        const names = SUBJECTS
+          .filter(function (s) { return grp.subjects.indexOf(s.id) !== -1; })
+          .map(function (s) { return s.name; })
+          .join(', ');
+
+        packTitle.textContent = grp.packTitle;
+        packBadge.textContent = grp.pdfCount + ' PDFs · .ZIP';
+        packIncludes.textContent = 'Includes: ' + names;
+        packDownloadBtn.href = grp.zipPath;
+        packDownloadBtn.setAttribute('download', grp.zipName);
+        clearTimeout(packResetTimer);
+        packDownloadBtn.classList.remove('started');
+        packDownloadBtn.textContent = 'Download ' + grp.packTitle + ' (' + grp.pdfCount + ' PDFs · .zip)';
+      }
+
+      filterChips.addEventListener('click', function (e) {
+        const btn = e.target.closest('[data-group]');
+        if (!btn) return;
+        activeGroupId = btn.getAttribute('data-group');
+        renderChips();
+        updatePackBar();
+        renderCards();
+      });
+
+      searchInput.addEventListener('input', function () {
+        searchTerm = searchInput.value.trim().toLowerCase();
+        renderCards();
+      });
+
+      packDownloadBtn.addEventListener('click', function () {
+        const grp = SUBJECT_GROUPS.find(function (g) { return g.id === activeGroupId; }) || SUBJECT_GROUPS[0];
+        packDownloadBtn.classList.add('started');
+        packDownloadBtn.textContent = 'Download started \u2713';
+        showToast('Download started — unzip ' + grp.zipName + ' after downloading.');
+        clearTimeout(packResetTimer);
+        packResetTimer = setTimeout(function () {
+          packDownloadBtn.classList.remove('started');
+          packDownloadBtn.textContent = 'Download ' + grp.packTitle + ' (' + grp.pdfCount + ' PDFs · .zip)';
+        }, 2800);
+      });
+
+      // =======================================================================
+      // SUBJECT CARDS RENDER (WITH ENCODED PDF PATHS)
+      // =======================================================================
+      function getVisibleSubjects() {
+        const grp = SUBJECT_GROUPS.find(function (g) { return g.id === activeGroupId; }) || SUBJECT_GROUPS[0];
+        return SUBJECTS.filter(function (s) {
+          if (grp.subjects.indexOf(s.id) === -1) return false;
+          if (!searchTerm) return true;
+          return (s.name + ' ' + s.code).toLowerCase().indexOf(searchTerm) !== -1;
+        });
+      }
+
+      function renderCards() {
+        const list = getVisibleSubjects();
+        matchCount.textContent = 'Showing ' + list.length + ' of ' + SUBJECTS.length + ' subjects';
+
+        if (list.length === 0) {
+          cardsGrid.innerHTML = '<div class="empty-state">No subjects match your current search or group filter.</div>';
+          return;
+        }
+
+        cardsGrid.innerHTML = list.map(function (s) {
+          const solved = solvedSet.has(s.id);
+          const qpHref = 'pdfs/' + encodeURIComponent(s.qpFile);
+          const akHref = 'pdfs/' + encodeURIComponent(s.akFile);
+
+          return (
+            '<article class="subject-card' + (solved ? ' is-solved' : '') + '" data-card="' + s.id + '">' +
+              '<div class="card-body">' +
+                '<div class="card-badges">' +
+                  '<span class="badge-num">#' + String(s.id).padStart(2, '0') + '</span>' +
+                  '<span class="badge-code">CODE ' + s.code + '</span>' +
+                '</div>' +
+                '<h3 class="card-title">' + s.name + '</h3>' +
+                '<div class="card-date">' + s.dateLabel + '</div>' +
+                '<div class="card-timer">' +
+                  '<span class="ct-prefix" id="ctp-' + s.id + '">' + s.timerPrefix + '</span>' +
+                  '<span class="ct-value" id="ctv-' + s.id + '">--d --h --m --s</span>' +
+                '</div>' +
+                '<div class="card-actions">' +
+                  '<div class="pdf-row">' +
+                    '<a class="btn-pdf btn-qp" href="' + qpHref + '" download="' + s.qpFile + '">Question Paper</a>' +
+                    '<a class="btn-pdf btn-ak" href="' + akHref + '" download="' + s.akFile + '">Model Answer Key</a>' +
+                  '</div>' +
+                  '<button type="button" class="btn-solved' + (solved ? ' solved' : '') + '" data-solve="' + s.id + '">' +
+                    (solved ? '\u2713 Solved' : 'Mark Solved') +
+                  '</button>' +
+                '</div>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+
+        updateAllCountdowns();
+      }
+
+      cardsGrid.addEventListener('mousemove', function (e) {
+        const card = e.target.closest('.subject-card');
+        if (!card) return;
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+
+      cardsGrid.addEventListener('click', function (e) {
+        const btn = e.target.closest('[data-solve]');
+        if (!btn) return;
+        const id = Number(btn.getAttribute('data-solve'));
+        if (solvedSet.has(id)) solvedSet.delete(id);
+        else solvedSet.add(id);
+        saveSolved();
+        updateProgress();
+        renderCards();
+      });
+
+      // =======================================================================
+      // UNIFIED 1-SECOND COUNTDOWN LOOP (NO RE-RENDERING)
+      // =======================================================================
+      const PAPER1_START = new Date('2027-02-08T11:00:00+05:30').getTime();
+      const PAPER1_END = new Date('2027-02-08T14:00:00+05:30').getTime();
+
+      function pad(n) {
+        return String(n).padStart(2, '0');
+      }
+
+      function updateAllCountdowns() {
+        const now = Date.now();
+
+        if (now < PAPER1_START) {
+          const d = PAPER1_START - now;
+          masterCdGrid.style.display = 'grid';
+          masterStatusBanner.style.display = 'none';
+          mDays.textContent = pad(Math.floor(d / 86400000));
+          mHours.textContent = pad(Math.floor((d / 3600000) % 24));
+          mMins.textContent = pad(Math.floor((d / 60000) % 60));
+          mSecs.textContent = pad(Math.floor((d / 1000) % 60));
+        } else if (now <= PAPER1_END) {
+          masterCdGrid.style.display = 'none';
+          masterStatusBanner.style.display = 'block';
+          masterStatusBanner.textContent = 'PAPER 1: ENGLISH (01) IS IN PROGRESS';
+        } else {
+          masterCdGrid.style.display = 'none';
+          masterStatusBanner.style.display = 'block';
+          masterStatusBanner.textContent = 'PAPER 1: ENGLISH (01) CONCLUDED — GOOD LUCK FOR REMAINING PAPERS';
+        }
+
+        SUBJECTS.forEach(function (s) {
+          const prefixEl = document.getElementById('ctp-' + s.id);
+          const valEl = document.getElementById('ctv-' + s.id);
+          if (!prefixEl || !valEl) return;
+
+          const startMs = new Date(s.startISO).getTime();
+          const endMs = new Date(s.endISO).getTime();
+
+          if (now < startMs) {
+            const diff = startMs - now;
+            const d = pad(Math.floor(diff / 86400000));
+            const h = pad(Math.floor((diff / 3600000) % 24));
+            const m = pad(Math.floor((diff / 60000) % 60));
+            const sec = pad(Math.floor((diff / 1000) % 60));
+            prefixEl.textContent = s.timerPrefix;
+            valEl.className = 'ct-value';
+            valEl.textContent = d + 'd ' + h + 'h ' + m + 'm ' + sec + 's';
+          } else if (now <= endMs) {
+            prefixEl.textContent = 'STATUS';
+            valEl.className = 'ct-live';
+            valEl.textContent = 'EXAM IN PROGRESS';
+          } else {
+            prefixEl.textContent = 'STATUS';
+            valEl.className = 'ct-done';
+            valEl.textContent = 'EXAM CONCLUDED';
+          }
+        });
+      }
+
+      // =======================================================================
+      // CHAPTER WEIGHTAGE TABS & TABLE
+      // =======================================================================
+      function renderWeightage() {
+        weightageTabs.innerHTML = WEIGHTAGE.map(function (w) {
+          return '<button type="button" role="tab" aria-selected="' + (w.id === activeWeightageId) + '" class="w-tab' + (w.id === activeWeightageId ? ' active' : '') + '" data-wid="' + w.id + '">' + w.tab + '</button>';
+        }).join('');
+
+        const active = WEIGHTAGE.find(function (w) { return w.id === activeWeightageId; }) || WEIGHTAGE[0];
+        wTitle.textContent = active.title;
+        wMeta.textContent = active.meta;
+        wBody.innerHTML = active.rows.map(function (r) {
+          return '<tr><td>' + r[0] + '</td><td class="num">' + r[1] + '</td><td class="num">' + r[2] + '</td></tr>';
+        }).join('');
+        wFoot.innerHTML = '<tr><td>Total</td><td class="num">' + active.totalWithout + '</td><td class="num">' + active.totalWith + '</td></tr>';
+      }
+
+      weightageTabs.addEventListener('click', function (e) {
+        const tab = e.target.closest('[data-wid]');
+        if (!tab) return;
+        activeWeightageId = Number(tab.getAttribute('data-wid'));
+        renderWeightage();
+      });
+
+      // =======================================================================
+      // SHARE VAULT BUTTONS
+      // =======================================================================
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('Link Copied!');
+        } catch (err) {
+          showToast('Copy URL from address bar to share');
+        }
+        document.body.removeChild(ta);
+      }
+
+      document.querySelectorAll('[data-share-btn]').forEach(function (btn) {
+        btn.addEventListener('click', async function () {
+          const shareUrl = window.location.href;
+          if (navigator.share) {
+            try {
+              await navigator.share({
+                title: 'HSC 2027 // DM-27 Vault',
+                text: '18 Board-Ready Maharashtra HSC Class 12 Practice Papers & Model Answer Keys by Daksh Mata',
+                url: shareUrl
+              });
+              return;
+            } catch (err) {
+              if (err && err.name === 'AbortError') return;
+            }
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            try {
+              await navigator.clipboard.writeText(shareUrl);
+              showToast('Link Copied!');
+              return;
+            } catch (err) {}
+          }
+          fallbackCopy(shareUrl);
+        });
+      });
+
+      // =======================================================================
+      // FLOATING EXAM TIMER PILL + WEB AUDIO CHIME
+      // =======================================================================
+      let etTotal = 10800;
+      let etLeft = 10800;
+      let etTimer = null;
+
+      function fmtHMS(sec) {
+        const h = pad(Math.floor(sec / 3600));
+        const m = pad(Math.floor((sec % 3600) / 60));
+        const s = pad(sec % 60);
+        return h + ':' + m + ':' + s;
+      }
+
+      function playChime() {
+        try {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+          const ctx = new AC();
+          [880, 1174.66, 1318.51].forEach(function (freq, i) {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.value = freq;
+            gain.gain.setValueAtTime(0.001, ctx.currentTime + i * 0.16);
+            gain.gain.exponentialRampToValueAtTime(0.14, ctx.currentTime + i * 0.16 + 0.04);
+            gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.16 + 0.35);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(ctx.currentTime + i * 0.16);
+            osc.stop(ctx.currentTime + i * 0.16 + 0.36);
+          });
+        } catch (err) {}
+      }
+
+      function updateEtUI() {
+        const formatted = fmtHMS(etLeft);
+        etDisplay.textContent = formatted;
+        etPillText.textContent = formatted;
+        const running = Boolean(etTimer);
+        etStartBtn.textContent = running ? 'Pause' : 'Start';
+        etStartBtn.classList.toggle('running', running);
+        etPill.classList.toggle('running', running);
+      }
+
+      function stopEt() {
+        if (etTimer) {
+          clearInterval(etTimer);
+          etTimer = null;
+        }
+        updateEtUI();
+      }
+
+      etPill.addEventListener('click', function () {
+        const open = etPanel.classList.toggle('open');
+        etPill.setAttribute('aria-expanded', String(open));
+      });
+
+      etCollapseBtn.addEventListener('click', function () {
+        etPanel.classList.remove('open');
+        etPill.setAttribute('aria-expanded', 'false');
+      });
+
+      etStartBtn.addEventListener('click', function () {
+        if (etTimer) {
+          stopEt();
+          return;
+        }
+        if (etLeft <= 0) etLeft = etTotal;
+        etTimer = setInterval(function () {
+          if (etLeft > 0) etLeft -= 1;
+          updateEtUI();
+          if (etLeft <= 0) {
+            stopEt();
+            playChime();
+            showToast('Time is up! Check the Model Answer Key.');
+          }
+        }, 1000);
+        updateEtUI();
+      });
+
+      etResetBtn.addEventListener('click', function () {
+        stopEt();
+        etLeft = etTotal;
+        updateEtUI();
+      });
+
+      etPresetBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const secs = Number(btn.getAttribute('data-seconds'));
+          stopEt();
+          etTotal = secs;
+          etLeft = secs;
+          etPresetBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          updateEtUI();
+        });
+      });
+
+      // =======================================================================
+      // BOOT
+      // =======================================================================
+      loadSolved();
+      updateProgress();
+      renderChips();
+      updatePackBar();
+      renderCards();
+      renderWeightage();
+      updateEtUI();
+      setInterval(updateAllCountdowns, 1000);
+
+      if (!isTermsAgreed()) {
+        openTerms(true);
+      }
+    })();
+  </script>
+</body>
+</html>
